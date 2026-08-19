@@ -121,4 +121,4 @@ true root.
 
 ## License
 
-MIT — do whatever you'd like with it.
+This project is licensed under the MIT License [LICENSE](LICENSE) - do whatever you'd like with it.
