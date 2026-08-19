@@ -31,12 +31,6 @@ C# and Windows Forms (.NET Framework 4.8).
   scientific keypad, and a live status bar. The window is intentionally
   non-resizable so the layout always looks right.
 
-## Screenshot
-
-The app opens to a dark, card-based layout: an expression bar across the
-top, a scientific keypad and history list on the left, and equation/
-calculus tools with a result panel on the right.
-
 ## Getting started
 
 ### Requirements
@@ -119,6 +113,11 @@ These are numerical approximations, not symbolic computation — results
 for derivatives and integrals are estimates, and the residual shown after
 solving an equation tells you how close the returned `x` actually is to a
 true root.
+
+
+## Screenshot
+
+<img width="1042" height="762" alt="image" src="https://github.com/user-attachments/assets/4ea91e5f-2025-4383-9f8a-d40f960f1e98" />
 
 ## License
 
